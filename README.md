@@ -1,3 +1,62 @@
+<div align="center">
+
+# 📸 PhotoAlbum Pro
+
+**The professional photo album maker for Mac — 3,200+ hand-curated templates across 16 cultural traditions.**
+
+[![Download on the App Store](https://img.shields.io/badge/Download-App%20Store-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/id6766112202)
+[![Platform](https://img.shields.io/badge/platform-macOS-black?logo=apple)](https://apps.apple.com/app/id6766112202)
+[![SwiftUI](https://img.shields.io/badge/SwiftUI-0071E3?logo=swift&logoColor=white)](https://developer.apple.com/swiftui/)
+[![Website](https://img.shields.io/badge/website-luminadevapps.com-1575F9)](https://luminadevapps.com)
+
+Made by [**Lumina Dev Apps**](https://luminadevapps.com) · Oshawa, Ontario, Canada
+
+</div>
+
+---
+
+## Overview
+
+**PhotoAlbum Pro** is a professional photo album designer for macOS. Choose from **3,200+ hand-curated templates** spanning **16 cultural traditions**, drop in your photos, and produce a polished, print-ready album — weddings, ceremonies, family milestones, and more.
+
+## ✨ Features
+
+- 🎨 **3,200+ templates** — hand-curated layouts for every occasion
+- 🌏 **16 cultural traditions** — designs that reflect a range of ceremonies and celebrations
+- 🖼️ **Drag-and-drop editing** — arrange photos with a native, fast macOS interface
+- 🖨️ **Print-ready output** — export high-quality albums ready for printing
+- 💍 **Built for ceremonies** — wedding and event layouts as a first-class use case
+- 🍎 **Native Mac app** — designed for macOS, not a web wrapper
+
+## 📲 Download
+
+<a href="https://apps.apple.com/app/id6766112202">
+  <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="48">
+</a>
+
+Available on the Mac App Store worldwide. Universal link: **https://apps.apple.com/app/id6766112202**
+
+## 🛠️ Built with
+
+`Swift` · `SwiftUI` · native macOS document & print pipeline
+
+## 💬 Support
+
+- 🌐 [luminadevapps.com](https://luminadevapps.com)
+- ✉️ support@luminadevapps.com
+
+## About
+
+PhotoAlbum Pro is developed by **Lumina Dev Apps**, an iOS & macOS studio in Oshawa, Ontario, Canada, building creative, business, and productivity software used across 57 countries.
+
+© 2026 Lumina Dev Apps — a division of Direct Parcel Distributors Inc.
+
+
+---
+
+<details>
+<summary>🌍 App Store links by country</summary>
+
 # PhotoAlbumPro
 PhotoAlbum Pro is the professional photo album maker for Mac. Design beautiful ceremony albums in minutes with 3,200 hand-curated templates spanning 16 cultural traditions — Wedding, Religious, South Asian, East Asian, Middle Eastern, Latin American, African &amp; Diaspora, Southeast Asian.
 
@@ -215,3 +274,6 @@ _Generated May 24, 2026 at 13:03_
 
 ---
 
+
+
+</details>
