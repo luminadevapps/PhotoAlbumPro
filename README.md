@@ -1,12 +1,11 @@
 <div align="center">
 
-# 📸 PhotoAlbum Pro
+# 📸 PhotoAlbumPro
 
-**The professional photo album maker for Mac — 3,200+ hand-curated templates across 16 cultural traditions.**
+**The professional photo album maker for Mac — 3,200+ templates across 16 cultural traditions.**
 
 [![Download on the App Store](https://img.shields.io/badge/Download-App%20Store-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/id6766112202)
-[![Platform](https://img.shields.io/badge/platform-macOS-black?logo=apple)](https://apps.apple.com/app/id6766112202)
-[![SwiftUI](https://img.shields.io/badge/SwiftUI-0071E3?logo=swift&logoColor=white)](https://developer.apple.com/swiftui/)
+[![Platform](https://img.shields.io/badge/platform-macOS-black?logo=apple)](https://luminadevapps.com)
 [![Website](https://img.shields.io/badge/website-luminadevapps.com-1575F9)](https://luminadevapps.com)
 
 Made by [**Lumina Dev Apps**](https://luminadevapps.com) · Oshawa, Ontario, Canada
@@ -17,28 +16,18 @@ Made by [**Lumina Dev Apps**](https://luminadevapps.com) · Oshawa, Ontario, Can
 
 ## Overview
 
-**PhotoAlbum Pro** is a professional photo album designer for macOS. Choose from **3,200+ hand-curated templates** spanning **16 cultural traditions**, drop in your photos, and produce a polished, print-ready album — weddings, ceremonies, family milestones, and more.
+The professional photo album maker for Mac — 3,200+ templates across 16 cultural traditions.
 
 ## ✨ Features
 
-- 🎨 **3,200+ templates** — hand-curated layouts for every occasion
-- 🌏 **16 cultural traditions** — designs that reflect a range of ceremonies and celebrations
-- 🖼️ **Drag-and-drop editing** — arrange photos with a native, fast macOS interface
-- 🖨️ **Print-ready output** — export high-quality albums ready for printing
-- 💍 **Built for ceremonies** — wedding and event layouts as a first-class use case
-- 🍎 **Native Mac app** — designed for macOS, not a web wrapper
+- 3,200+ hand-curated templates
+- 16 cultural traditions
+- Drag-and-drop editing
+- Print-ready export
 
 ## 📲 Download
 
-<a href="https://apps.apple.com/app/id6766112202">
-  <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="48">
-</a>
-
-Available on the Mac App Store worldwide. Universal link: **https://apps.apple.com/app/id6766112202**
-
-## 🛠️ Built with
-
-`Swift` · `SwiftUI` · native macOS document & print pipeline
+[Download on the App Store](https://apps.apple.com/app/id6766112202) — per-country links below.
 
 ## 💬 Support
 
@@ -47,10 +36,9 @@ Available on the Mac App Store worldwide. Universal link: **https://apps.apple.c
 
 ## About
 
-PhotoAlbum Pro is developed by **Lumina Dev Apps**, an iOS & macOS studio in Oshawa, Ontario, Canada, building creative, business, and productivity software used across 57 countries.
+Developed by **Lumina Dev Apps**, an iOS & macOS studio in Oshawa, Ontario, Canada — apps used across 57 countries.
 
 © 2026 Lumina Dev Apps — a division of Direct Parcel Distributors Inc.
-
 
 ---
 
